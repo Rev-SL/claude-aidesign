@@ -1,0 +1,5 @@
+date,order_ref,source,location,customer_name,phone,email,address,item,category,qty,unit_price,line_total,shipping_fee,payment_method,delivery_method,status,preorder,refund,tracking,notes
+2026-12-01,PO-AB12CD34,website,Pilar,Sample Buyer A,09170000000,buyer.a@example.com,"123 Sample St, Las Pinas",30th Celebration Elite Trainer Box,Sealed,2,6500,13000,150,Gcash,LBC,Complete,,,,
+2026-12-01,PO-AB12CD34,website,Pilar,Sample Buyer A,09170000000,buyer.a@example.com,"123 Sample St, Las Pinas",30th Booster Bundle,Sealed,1,4500,4500,,Gcash,LBC,Complete,,,,same order as row above
+2026-12-02,M-1202-01,meta,Pilar,Sample Buyer B,09180000000,,,PSA 10 Charizard V (Alternate Full Art),Slab,1,58000,58000,,BDO,Meetup,Complete,,,,chat via FB page ad
+2026-12-02,A1-1202-03,walk in,OneAyala,,,,,Delta Reign Booster Bundle,Sealed,2,3000,6000,,Cash,walk in,Complete,,,,glass cab slip #3
